@@ -1,35 +1,35 @@
 # Claude-AI-Setup
 
-Un singolo comando per configurare Claude AI su un nuovo PC con tutti i tool, skill e MCP.
+A single command to configure Claude AI on a new PC with all the tools, skills and MCPs you need.
 
-## Installazione
+## Installation
 
-Copia e incolla nel terminale:
+Copy and paste into your terminal:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Iklazohr/Claude-AI-Setup/main/setup-claude.sh | bash
 ```
 
-Nessun clone, nessun download manuale. Installa tutto in automatico.
+No clone, no manual download. Installs everything automatically.
 
-## Cosa installa
+## What it installs
 
-| # | Tool | Descrizione |
+| # | Tool | Description |
 |---|------|-------------|
-| 1 | **Modello Opus Plan** | Opus per pianificare + Sonnet per scrivere codice (`/model opusplan`) |
-| 2 | **[framer-motion](https://www.npmjs.com/package/framer-motion)** | Libreria di animazioni per React (`npm install motion`) |
-| 3 | **[UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design intelligence con 161 regole, 67 stili UI, 161 palette colori e 57 font pairing |
-| 4 | **[Magic MCP (21st.dev)](https://21st.dev/magic-chat?mcp_section=true)** | Componenti UI generati da AI tramite MCP server |
-| 5 | **[notebooklm-py](https://github.com/teng-lin/notebooklm-py)** | API Python per Google NotebookLM (notebook, fonti, audio, chat) |
+| 1 | **Opus Plan Model** | Opus for planning + Sonnet for writing code (`/model opusplan`) |
+| 2 | **[framer-motion](https://www.npmjs.com/package/framer-motion)** | Animation library for React (`npm install motion`) |
+| 3 | **[UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design intelligence with 161 rules, 67 UI styles, 161 color palettes and 57 font pairings |
+| 4 | **[Magic MCP (21st.dev)](https://21st.dev/magic-chat?mcp_section=true)** | AI-generated UI components via MCP server |
+| 5 | **[notebooklm-py](https://github.com/teng-lin/notebooklm-py)** | Python API for Google NotebookLM (notebooks, sources, audio, chat) |
 
-## Requisiti
+## Requirements
 
-- **Node.js** e **npm**
-- **Python 3.10+** e **pip**
+- **Node.js** and **npm**
+- **Python 3.10+** and **pip**
 - **Claude Code CLI**
 
-## Dopo l'installazione
+## After installation
 
-1. Apri Claude Code ed esegui `/model opusplan`
-2. Autenticati con Google NotebookLM: `notebooklm login`
-3. In un progetto: `uipro init --ai claude`
+1. Open Claude Code and run `/model opusplan`
+2. Authenticate with Google NotebookLM: `notebooklm login`
+3. In a project: `uipro init --ai claude`
