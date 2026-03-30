@@ -16,7 +16,7 @@ Nessun clone, nessun download manuale. Installa tutto in automatico.
 
 | # | Tool | Descrizione |
 |---|------|-------------|
-| 1 | **Modello Opus** | Imposta Claude Opus come modello principale (`/model opus`) |
+| 1 | **Modello Opus Plan** | Opus per pianificare + Sonnet per scrivere codice (`/model opusplan`) |
 | 2 | **[framer-motion](https://www.npmjs.com/package/framer-motion)** | Libreria di animazioni per React (`npm install motion`) |
 | 3 | **[UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design intelligence con 161 regole, 67 stili UI, 161 palette colori e 57 font pairing |
 | 4 | **[Magic MCP (21st.dev)](https://21st.dev/magic-chat?mcp_section=true)** | Componenti UI generati da AI tramite MCP server |
@@ -30,6 +30,6 @@ Nessun clone, nessun download manuale. Installa tutto in automatico.
 
 ## Dopo l'installazione
 
-1. Apri Claude Code ed esegui `/model opus`
+1. Apri Claude Code ed esegui `/model opusplan`
 2. Autenticati con Google NotebookLM: `notebooklm login`
 3. In un progetto: `uipro init --ai claude`

@@ -3,6 +3,7 @@
 # Setup Claude AI - Configurazione completa per un nuovo PC
 # Uso: curl -fsSL https://raw.githubusercontent.com/Iklazohr/Claude-AI-Setup/main/setup-claude.sh | bash
 #
+# Modello: opusplan = Opus per pianificare, Sonnet per scrivere codice
 # Installa direttamente tutti i tool senza bisogno di clonare la repo.
 #
 
@@ -26,15 +27,15 @@ echo "============================================"
 echo -e "${NC}"
 
 # ============================================================
-# 1. Modello: /model opus
+# 1. Modello: /model opusplan (Opus per plan, Sonnet per code)
 # ============================================================
-print_step "1/5 - Modello Claude Opus"
+print_step "1/5 - Modello Claude Opus Plan (Opus plan + Sonnet code)"
 if command -v claude &> /dev/null; then
-    claude config set model opus 2>/dev/null && print_success "Modello impostato su Opus" || {
-        print_warning "Imposta manualmente in Claude Code: /model opus"
+    claude config set model opusplan 2>/dev/null && print_success "Modello impostato su opusplan" || {
+        print_warning "Imposta manualmente in Claude Code: /model opusplan"
     }
 else
-    print_warning "Claude CLI non trovato. Imposta manualmente: /model opus"
+    print_warning "Claude CLI non trovato. Imposta manualmente: /model opusplan"
 fi
 
 # ============================================================
@@ -100,7 +101,7 @@ echo -e "${GREEN}  Setup completato!${NC}"
 echo -e "${GREEN}============================================${NC}"
 echo ""
 echo "Prossimi passi:"
-echo "  1. Apri Claude Code ed esegui: /model opus"
+echo "  1. Apri Claude Code ed esegui: /model opusplan"
 echo "  2. Autenticati con Google: notebooklm login"
 echo "  3. In un progetto: uipro init --ai claude"
 echo ""
