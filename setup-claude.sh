@@ -85,7 +85,7 @@ PIP_CMD=$(command -v pip3 2>/dev/null || command -v pip 2>/dev/null || true)
 
 if [ -n "$PIP_CMD" ]; then
     $PIP_CMD install "notebooklm-py[browser]"
-    python3 -m playwright install chromium 2>/dev/null || true
+    python -m playwright install chromium
     print_success "notebooklm-py installed"
     echo "  Authenticate with: notebooklm login"
 else
