@@ -1,6 +1,16 @@
 # Claude-AI-Setup
 
-Script per configurare Claude AI su un nuovo PC con tutti i tool, skill e MCP necessari.
+Un singolo comando per configurare Claude AI su un nuovo PC con tutti i tool, skill e MCP.
+
+## Installazione
+
+Copia e incolla nel terminale:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Iklazohr/Claude-AI-Setup/main/setup-claude.sh | bash
+```
+
+Nessun clone, nessun download manuale. Installa tutto in automatico.
 
 ## Cosa installa
 
@@ -14,20 +24,12 @@ Script per configurare Claude AI su un nuovo PC con tutti i tool, skill e MCP ne
 
 ## Requisiti
 
-- **Node.js** e **npm** (per framer-motion, UI UX Pro Max, Magic MCP)
-- **Python 3.10+** e **pip** (per notebooklm-py)
-- **Claude Code CLI** (per configurare Magic MCP)
-
-## Installazione
-
-```bash
-git clone https://github.com/iklazohr/claude-ai-setup.git
-cd claude-ai-setup
-./setup-claude.sh
-```
+- **Node.js** e **npm**
+- **Python 3.10+** e **pip**
+- **Claude Code CLI**
 
 ## Dopo l'installazione
 
 1. Apri Claude Code ed esegui `/model opus`
 2. Autenticati con Google NotebookLM: `notebooklm login`
-3. In un progetto, inizializza UI UX Pro Max: `uipro init --ai claude`
+3. In un progetto: `uipro init --ai claude`
